@@ -1,0 +1,8 @@
+{
+  "name": "twikoo-backend",
+  "version": "1.0.0",
+  "description": "Twikoo comment backend for Vercel",
+  "dependencies": {
+    "twikoo-vercel": "latest"
+  }
+}
